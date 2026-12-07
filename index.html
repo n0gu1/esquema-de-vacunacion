@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es-GT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3f9fc">
+  <meta name="description" content="Descarga Esquema de vacunación, una app Android para consultar el calendario infantil de Guatemala por edad.">
+  <title>Esquema de vacunación · Descarga para Android</title>
+  <link rel="icon" type="image/svg+xml" href="icono.svg">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #153548;
+      background: #f3f9fc;
+      line-height: 1.55;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #075c7c; text-underline-offset: 0.2em; }
+    a:focus-visible { outline: 3px solid #096989; outline-offset: 4px; }
+    ::selection { color: #102e3e; background: #bfeaf8; }
+
+    .sitio {
+      width: min(calc(100% - 2rem), 43rem);
+      margin-inline: auto;
+    }
+
+    .barra {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.35rem 1rem;
+      padding-block: 1.15rem;
+      border-bottom: 1px solid #cfe2eb;
+      font-size: 0.86rem;
+    }
+
+    .barra p { margin: 0; font-weight: 700; }
+    .barra a { font-weight: 620; }
+
+    .descarga {
+      margin-block: clamp(1.5rem, 7vh, 4.25rem) 1.75rem;
+      padding: clamp(1.35rem, 6vw, 3rem);
+      border: 1px solid #c9e4ef;
+      border-radius: 1.15rem;
+      background: #e0f1fa;
+    }
+
+    .icono {
+      display: block;
+      width: 4rem;
+      height: 4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    h1 {
+      max-width: 18ch;
+      margin: 0;
+      font-size: clamp(2rem, 6.5vw, 3.25rem);
+      line-height: 1.08;
+      letter-spacing: -0.038em;
+      text-wrap: balance;
+    }
+
+    .descripcion {
+      max-width: 48ch;
+      margin: 0.85rem 0 1.6rem;
+      color: #2d566b;
+    }
+
+    .boton {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-height: 3.15rem;
+      padding: 0.65rem 1.05rem;
+      border-radius: 0.6rem;
+      background: #087399;
+      color: white;
+      font-weight: 720;
+      text-decoration: none;
+    }
+
+    .boton:hover { background: #075b7b; }
+    .boton svg { flex: none; }
+    .datos {
+      margin: 0.7rem 0 0;
+      color: #345b70;
+      font-size: 0.86rem;
+    }
+
+    .pie {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.55rem 1rem;
+      padding-bottom: 1.4rem;
+      color: #405e70;
+      font-size: 0.86rem;
+    }
+
+    .pie p { margin: 0; }
+
+    @media (max-width: 30rem) {
+      .boton { justify-content: center; width: 100%; }
+      .datos { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sitio">
+    <header class="barra">
+      <p>Descarga para Android</p>
+      <a href="https://github.com/n0gu1">n0gu1 en GitHub</a>
+    </header>
+
+    <main class="descarga" aria-labelledby="titulo">
+      <img class="icono" src="icono.svg" alt="" width="64" height="64">
+      <h1 id="titulo">Esquema de vacunación</h1>
+      <p class="descripcion">Consulta el calendario infantil de Guatemala en meses o años y compáralo con el carné.</p>
+
+      <a class="boton" href="https://github.com/n0gu1/esquema-de-vacunacion/releases/download/v0.1.0-prueba.1/esquema-de-vacunacion.apk">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" aria-hidden="true">
+          <path d="M12 3v11m-4-4 4 4 4-4M5 16v4h14v-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Descargar APK
+      </a>
+      <p class="datos">Android · Versión de prueba 0.1.0 · 169 MB</p>
+    </main>
+
+    <footer class="pie">
+      <p>Descarga directa, sin iniciar sesión.</p>
+      <a href="https://github.com/n0gu1/esquema-de-vacunacion/releases">Ver versiones en GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
